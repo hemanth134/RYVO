@@ -1,0 +1,72 @@
+{
+  "hash": "d9f923fa",
+  "configHash": "b5751e36",
+  "lockfileHash": "e3b0c442",
+  "browserHash": "671f3580",
+  "optimized": {
+    "capacitor-secure-storage-plugin": {
+      "src": "../../passenger-frontend/node_modules/capacitor-secure-storage-plugin/dist/esm/index.js",
+      "file": "capacitor-secure-storage-plugin.js",
+      "fileHash": "13532b3d",
+      "needsInterop": false
+    },
+    "react-dom": {
+      "src": "../../frontend/node_modules/react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "bbaec1d2",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../frontend/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "2fec3fb7",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../frontend/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "06a4584d",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../frontend/node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "8de4e26f",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../frontend/node_modules/react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "57373b4e",
+      "needsInterop": true
+    },
+    "socket.io-client": {
+      "src": "../../passenger-frontend/node_modules/socket.io-client/build/esm/index.js",
+      "file": "socket__io-client.js",
+      "fileHash": "33647dc1",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "dist-C1jfry--": {
+      "file": "dist-C1jfry--.js",
+      "isDynamicEntry": false
+    },
+    "react-CMum_NdB": {
+      "file": "react-CMum_NdB.js",
+      "isDynamicEntry": false
+    },
+    "react-dom-DOTDqbqz": {
+      "file": "react-dom-DOTDqbqz.js",
+      "isDynamicEntry": false
+    },
+    "rolldown-runtime-nwr4M8im": {
+      "file": "rolldown-runtime-nwr4M8im.js",
+      "isDynamicEntry": false
+    },
+    "web-viUOLFIt": {
+      "file": "web-viUOLFIt.js",
+      "isDynamicEntry": true
+    }
+  }
+}

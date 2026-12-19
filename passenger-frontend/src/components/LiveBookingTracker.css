@@ -1,0 +1,138 @@
+.passenger-tracking-list {
+  display: grid;
+  gap: 14px;
+}
+
+.live-tracking-card {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid #e4e9e1;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.live-tracking-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.live-tracking-heading h3 {
+  margin: 7px 0 4px;
+  color: #29372d;
+  font-size: 15px;
+}
+
+.live-tracking-heading h3 span {
+  color: #92a086;
+}
+
+.live-tracking-heading p,
+.live-driver-details,
+.live-map-placeholder {
+  margin: 0;
+  color: #788477;
+  font-size: 12px;
+}
+
+.live-driver-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  padding: 11px 13px;
+  border-radius: 8px;
+  background: #f5f8ef;
+}
+
+.live-driver-details b {
+  color: #394b35;
+}
+
+.live-route-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.live-route-summary > div {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  min-width: 0;
+  padding: 11px;
+  border: 1px solid #edf0e9;
+  border-radius: 8px;
+}
+
+.live-route-summary small {
+  color: #8d9988;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .6px;
+}
+
+.live-route-summary b {
+  overflow-wrap: anywhere;
+  color: #3c4a3a;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.live-map-wrap {
+  position: relative;
+}
+
+.live-map {
+  width: 100%;
+  height: 330px;
+  border-radius: 9px;
+  background: #f0f3ed;
+}
+
+.live-map-placeholder {
+  display: grid;
+  min-height: 110px;
+  align-content: center;
+  justify-items: center;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 9px;
+  background: #f3f6ef;
+  text-align: center;
+}
+
+.live-map-placeholder small {
+  color: #97a091;
+  font-size: 10px;
+}
+
+.live-map-message,
+.live-tracking-error {
+  margin: 0;
+  color: #a64335;
+  font-size: 11px;
+}
+
+.live-navigation-link {
+  justify-self: start;
+  color: #506f35;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.live-navigation-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .live-route-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .live-map {
+    height: 260px;
+  }
+}

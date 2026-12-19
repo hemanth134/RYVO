@@ -1,0 +1,11 @@
+Flask
+Flask-Cors
+Flask-SocketIO
+Flask-SQLAlchemy
+Flask-Bcrypt
+Flask-JWT-Extended
+PyMySQL
+python-dotenv
+gunicorn
+cryptography
+simple-websocket

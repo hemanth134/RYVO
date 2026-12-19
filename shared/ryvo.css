@@ -1,0 +1,2065 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --ryvo-black: #10120f;
+  --ryvo-ink: #191c17;
+  --ryvo-lime: #c9ef5e;
+  --ryvo-lime-soft: #eff5df;
+  --ryvo-paper: #f5f6f3;
+  --ryvo-white: #fff;
+  --ryvo-muted: #80887f;
+  --ryvo-border: #e5e9e2;
+  --ryvo-radius-control: 10px;
+  --ryvo-radius-card: 14px;
+  --ryvo-space-1: 4px;
+  --ryvo-space-2: 8px;
+  --ryvo-space-3: 12px;
+  --ryvo-space-4: 16px;
+  --ryvo-space-5: 24px;
+  --ryvo-space-6: 32px;
+  --ryvo-font-body: "DM Sans", sans-serif;
+  --ryvo-font-display: "Manrope", sans-serif;
+}
+
+.ryvo-portal {
+  color: var(--ryvo-ink);
+  font-family: var(--ryvo-font-body);
+  background: var(--ryvo-paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+.ryvo-portal *,
+.ryvo-portal *::before,
+.ryvo-portal *::after {
+  box-sizing: border-box;
+}
+
+.ryvo-portal h1,
+.ryvo-portal h2,
+.ryvo-portal h3,
+.ryvo-portal h4 {
+  font-family: var(--ryvo-font-display);
+}
+
+.ryvo-portal button,
+.ryvo-portal input,
+.ryvo-portal select,
+.ryvo-portal textarea {
+  font-family: var(--ryvo-font-body);
+}
+
+.ryvo-portal button {
+  border-radius: var(--ryvo-radius-control);
+}
+
+.ryvo-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+
+.ryvo-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ryvo-space-3);
+  color: var(--ryvo-ink);
+  text-align: left;
+}
+
+.ryvo-brand-mark {
+  display: block;
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+  border-radius: 11px;
+  background: var(--ryvo-black);
+  object-fit: cover;
+}
+
+.ryvo-brand-copy {
+  display: grid;
+  gap: 2px;
+}
+
+.ryvo-brand-copy b {
+  color: inherit;
+  font: 800 17px var(--ryvo-font-display);
+  letter-spacing: 2px;
+}
+
+.ryvo-brand-copy small {
+  color: var(--ryvo-muted);
+  font: 600 9px var(--ryvo-font-body);
+  letter-spacing: .2px;
+}
+
+.ryvo-brand-copy i {
+  margin-top: 2px;
+  color: #788073;
+  font: 700 7px var(--ryvo-font-body);
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.ryvo-brand--compact .ryvo-brand-mark {
+  flex-basis: 48px;
+  width: 48px;
+  height: 48px;
+  border-radius: 9px;
+}
+
+.ryvo-brand--compact .ryvo-brand-copy b {
+  font-size: 15px;
+}
+
+.ryvo-brand--compact .ryvo-brand-copy small {
+  font-size: 8px;
+}
+
+.ryvo-auth-layout {
+  display: grid;
+  min-height: 100vh;
+  grid-template-columns: minmax(0, 1.05fr) minmax(410px, .95fr);
+  background: var(--ryvo-paper);
+}
+
+.ryvo-auth-story {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 45px clamp(32px, 6vw, 88px) 28px;
+  background: var(--ryvo-black);
+  color: var(--ryvo-white);
+}
+
+.ryvo-auth-story::before,
+.ryvo-auth-story::after {
+  position: absolute;
+  right: -230px;
+  width: 620px;
+  height: 620px;
+  border: 1px solid #ffffff12;
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.ryvo-auth-story::before {
+  top: 16%;
+  box-shadow: 0 0 0 70px #ffffff08;
+}
+
+.ryvo-auth-story::after {
+  top: 27%;
+  right: -310px;
+}
+
+.ryvo-auth-story .ryvo-brand {
+  position: relative;
+  z-index: 1;
+  color: var(--ryvo-white);
+}
+
+.ryvo-auth-story .ryvo-brand-copy small {
+  color: #a5ada2;
+}
+
+.ryvo-auth-story .ryvo-brand-copy i {
+  color: var(--ryvo-lime);
+}
+
+.ryvo-story-copy {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 550px);
+  margin: 30px 0 40px;
+}
+
+.ryvo-story-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--ryvo-lime);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.ryvo-story-kicker i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ryvo-lime);
+  box-shadow: 0 0 0 4px #c9ef5e20;
+}
+
+.ryvo-story-copy h1 {
+  margin: 23px 0 17px;
+  color: var(--ryvo-white);
+  font: 800 clamp(43px, 5.7vw, 72px)/1.07 var(--ryvo-font-display);
+  letter-spacing: -3px;
+}
+
+.ryvo-story-copy h1 em {
+  display: block;
+  color: var(--ryvo-lime);
+  font-style: normal;
+}
+
+.ryvo-story-copy > p {
+  max-width: 430px;
+  color: #c2c8c0;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.ryvo-story-points {
+  display: grid;
+  gap: 13px;
+  margin-top: 38px;
+}
+
+.ryvo-story-points > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ryvo-story-points > div > span {
+  display: grid;
+  flex: 0 0 32px;
+  height: 32px;
+  place-items: center;
+  border: 1px solid #ffffff28;
+  border-radius: 10px;
+  color: var(--ryvo-lime);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.ryvo-story-points p {
+  margin: 0;
+  color: #e0e4dd;
+  font-size: 12px;
+}
+
+.ryvo-story-foot {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #879087;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.ryvo-story-foot span {
+  padding: 0 6px;
+  color: var(--ryvo-lime);
+}
+
+.ryvo-auth-panel-wrap {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 40px clamp(22px, 4vw, 58px);
+}
+
+.ryvo-auth-card {
+  width: min(100%, 450px);
+  padding: var(--ryvo-space-5);
+  border: 1px solid var(--ryvo-border);
+  border-radius: var(--ryvo-radius-card);
+  background: var(--ryvo-white);
+  box-shadow: 0 18px 55px #1216100c;
+}
+
+.ryvo-auth-card .ryvo-brand {
+  margin-bottom: 27px;
+}
+
+.ryvo-auth-card .ryvo-brand-copy i {
+  color: #7b8378;
+}
+
+.ryvo-button {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ryvo-space-2);
+  padding: 0 var(--ryvo-space-4);
+  border: 1px solid transparent;
+  border-radius: var(--ryvo-radius-control);
+  font-size: 12px;
+  font-weight: 700;
+  transition: background .16s ease, transform .16s ease;
+}
+
+.ryvo-button--primary {
+  background: var(--ryvo-lime);
+  color: var(--ryvo-black);
+}
+
+.ryvo-button--primary:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: #d7f58a;
+}
+
+.ryvo-button--secondary {
+  border-color: var(--ryvo-border);
+  background: var(--ryvo-white);
+  color: var(--ryvo-ink);
+}
+
+.ryvo-button--secondary:hover:not(:disabled) {
+  background: var(--ryvo-paper);
+}
+
+.ryvo-card {
+  border: 1px solid var(--ryvo-border);
+  border-radius: var(--ryvo-radius-card);
+  background: var(--ryvo-white);
+  box-shadow: 0 5px 20px #11140f08;
+}
+
+.ryvo-portal .passenger-sidebar,
+.ryvo-portal .driver-sidebar {
+  background: var(--ryvo-black);
+  color: var(--ryvo-white);
+}
+
+.ryvo-portal .passenger-sidebar .ryvo-brand,
+.ryvo-portal .driver-sidebar .ryvo-brand {
+  color: var(--ryvo-white);
+}
+
+.ryvo-portal .passenger-sidebar .ryvo-brand-copy small,
+.ryvo-portal .driver-sidebar .ryvo-brand-copy small {
+  color: #a5ada2;
+}
+
+.ryvo-portal .passenger-sidebar .ryvo-brand-copy i,
+.ryvo-portal .driver-sidebar .ryvo-brand-copy i {
+  color: var(--ryvo-lime);
+}
+
+.ryvo-customer.passenger-dashboard {
+  display: grid !important;
+  min-height: 100vh;
+  grid-template-columns: 248px minmax(0, 1fr);
+  background: var(--ryvo-paper);
+}
+
+.ryvo-customer .passenger-sidebar {
+  z-index: 10;
+  width: 248px !important;
+  min-width: 248px !important;
+  padding: 24px 15px;
+  border-right: 1px solid #ffffff12;
+}
+
+.ryvo-sidebar-brand {
+  padding: 2px 6px 21px;
+  border-bottom: 1px solid #ffffff18;
+}
+
+.ryvo-customer .passenger-sidebar nav {
+  display: grid !important;
+  gap: 5px;
+  margin-top: 21px;
+}
+
+.ryvo-customer .passenger-sidebar nav button {
+  min-height: 43px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #c3c9c0;
+  font: 600 11px var(--ryvo-font-body);
+  text-align: left;
+}
+
+.ryvo-customer .passenger-sidebar nav button span {
+  width: 22px;
+  min-width: 22px;
+  color: #b6beb3;
+  font-size: 15px;
+}
+
+.ryvo-customer .passenger-sidebar nav button.active {
+  background: var(--ryvo-lime);
+  color: var(--ryvo-black);
+  font-weight: 700;
+}
+
+.ryvo-customer .passenger-sidebar nav button.active span {
+  color: var(--ryvo-black);
+}
+
+.ryvo-customer .passenger-sidebar nav button:hover:not(.active) {
+  background: #ffffff10;
+  color: var(--ryvo-white);
+}
+
+.ryvo-customer .passenger-sidebar > button {
+  min-height: 42px;
+  margin-top: auto;
+  border: 1px solid #ffffff20;
+  border-radius: 10px;
+  background: #ffffff0b;
+  color: #e0e4de;
+  font: 600 10px var(--ryvo-font-body);
+}
+
+.ryvo-customer .passenger-sidebar > button:hover {
+  background: #ffffff16;
+}
+
+.ryvo-customer .passenger-main {
+  width: auto !important;
+  min-width: 0;
+  margin: 0 !important;
+  padding: 0 clamp(20px, 4vw, 48px) 36px !important;
+}
+
+.ryvo-customer .passenger-dashboard-header {
+  min-height: 91px;
+  margin-bottom: 23px;
+  border-bottom-color: var(--ryvo-border);
+}
+
+.ryvo-customer .passenger-dashboard-header h1 {
+  margin: 0 0 4px;
+  color: var(--ryvo-ink);
+  font: 800 19px var(--ryvo-font-display);
+  letter-spacing: -.5px;
+}
+
+.ryvo-customer .passenger-dashboard-header p {
+  color: #8a9289;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.ryvo-customer .passenger-header-avatar,
+.ryvo-customer .passenger-small-avatar,
+.ryvo-customer .passenger-profile-avatar {
+  background: var(--ryvo-lime);
+  color: var(--ryvo-black);
+}
+
+.ryvo-customer .passenger-welcome {
+  border-radius: var(--ryvo-radius-card);
+  background: var(--ryvo-black);
+  box-shadow: none;
+}
+
+.ryvo-customer .passenger-welcome p {
+  color: #b8c0b5;
+}
+
+.ryvo-customer .passenger-stats-grid {
+  gap: 12px;
+}
+
+.ryvo-customer .passenger-stat-card,
+.ryvo-customer .passenger-content-card {
+  border: 1px solid var(--ryvo-border);
+  border-radius: var(--ryvo-radius-card);
+  background: var(--ryvo-white);
+  box-shadow: 0 5px 20px #11140f08;
+}
+
+.ryvo-customer .passenger-stat-icon,
+.ryvo-driver .metric-icon {
+  border-radius: 10px;
+  background: var(--ryvo-lime-soft) !important;
+  color: var(--ryvo-black) !important;
+}
+
+.ryvo-customer .passenger-primary-btn,
+.ryvo-customer .passenger-login-btn,
+.ryvo-customer .passenger-login-button,
+.ryvo-customer .passenger-register-button,
+.ryvo-customer .passenger-submit-btn,
+.ryvo-driver .primary-button,
+.ryvo-driver .small-primary,
+.ryvo-driver .ride-actions button:first-child,
+.ryvo-portal .ryvo-button--primary {
+  border: 1px solid transparent;
+  border-radius: var(--ryvo-radius-control);
+  background: var(--ryvo-lime) !important;
+  color: var(--ryvo-black) !important;
+  font-weight: 700;
+  box-shadow: none;
+}
+
+.ryvo-customer .passenger-primary-btn:hover,
+.ryvo-customer .passenger-login-btn:hover,
+.ryvo-customer .passenger-login-button:hover,
+.ryvo-customer .passenger-register-button:hover,
+.ryvo-driver .primary-button:hover:not(:disabled),
+.ryvo-driver .small-primary:hover:not(:disabled),
+.ryvo-driver .ride-actions button:first-child:hover {
+  background: #d7f58a !important;
+}
+
+.ryvo-customer .passenger-text-btn,
+.ryvo-customer .passenger-forgot-link,
+.ryvo-customer .passenger-toggle-password,
+.ryvo-customer .passenger-register-footer button,
+.ryvo-driver .text-button,
+.ryvo-driver .inline-link {
+  color: #596c35;
+}
+
+.ryvo-customer .passenger-login-container,
+.ryvo-customer .passenger-register-container {
+  min-height: 100vh;
+  padding: 0;
+  background: var(--ryvo-paper);
+  font-family: var(--ryvo-font-body);
+}
+
+.ryvo-customer .passenger-login-card,
+.ryvo-customer .passenger-register-card {
+  width: min(100%, 460px);
+  max-width: 460px;
+  padding: 31px;
+  border: 1px solid var(--ryvo-border);
+  border-radius: var(--ryvo-radius-card);
+  background: var(--ryvo-white);
+  box-shadow: 0 18px 55px #1216100c;
+}
+
+.ryvo-customer .passenger-login-brand,
+.ryvo-customer .passenger-register-brand {
+  margin-bottom: 26px;
+  text-align: left;
+}
+
+.ryvo-customer .passenger-login-brand h1,
+.ryvo-customer .passenger-register-brand h1,
+.ryvo-customer .passenger-login-brand p,
+.ryvo-customer .passenger-register-brand p {
+  display: none;
+}
+
+.ryvo-customer .passenger-login-logo,
+.ryvo-customer .passenger-register-logo {
+  display: none;
+}
+
+.ryvo-customer .passenger-login-heading h2,
+.ryvo-customer .passenger-register-heading h2 {
+  color: var(--ryvo-ink);
+  font: 800 25px var(--ryvo-font-display);
+  letter-spacing: -.8px;
+}
+
+.ryvo-customer .passenger-login-heading p,
+.ryvo-customer .passenger-register-heading p {
+  color: var(--ryvo-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.ryvo-customer .passenger-login-input-group label,
+.ryvo-customer .passenger-register-input label {
+  color: #495148;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.ryvo-customer .passenger-login-input-group input,
+.ryvo-customer .passenger-register-input input,
+.ryvo-customer .passenger-form-group input,
+.ryvo-customer .passenger-form-group select,
+.ryvo-customer .support-form textarea {
+  border-color: var(--ryvo-border);
+  border-radius: var(--ryvo-radius-control);
+  color: var(--ryvo-ink);
+  font-family: var(--ryvo-font-body);
+}
+
+.ryvo-customer .passenger-login-input-group input:focus,
+.ryvo-customer .passenger-register-input input:focus,
+.ryvo-customer .passenger-form-group input:focus,
+.ryvo-customer .passenger-form-group select:focus,
+.ryvo-customer .support-form textarea:focus {
+  border-color: #9dc04c;
+  box-shadow: 0 0 0 3px #c9ef5e2c;
+}
+
+.ryvo-customer .passenger-login-options input {
+  accent-color: #6f8d37;
+}
+
+.ryvo-customer .passenger-header-profile h4,
+.ryvo-customer .passenger-section-heading h2,
+.ryvo-customer .passenger-section-heading h3,
+.ryvo-customer .passenger-stat-card h2 {
+  color: var(--ryvo-ink);
+}
+
+.ryvo-customer .passenger-empty-state {
+  border-color: var(--ryvo-border);
+  border-radius: var(--ryvo-radius-card);
+}
+
+.ryvo-customer .passenger-empty-icon {
+  color: #546a2d;
+}
+
+.ryvo-driver.driver-app {
+  grid-template-columns: 248px minmax(0, 1fr);
+  background: var(--ryvo-paper);
+}
+
+.ryvo-driver .driver-sidebar {
+  width: 248px;
+  padding: 24px 15px;
+  border-right: 1px solid #ffffff12;
+}
+
+.ryvo-driver .sidebar-brand {
+  padding: 2px 6px 21px;
+  border-bottom: 1px solid #ffffff18;
+}
+
+.ryvo-driver .sidebar-label {
+  margin: 25px 9px 10px;
+  color: #8e978b;
+  font-size: 8px;
+}
+
+.ryvo-driver .sidebar-nav {
+  gap: 5px;
+}
+
+.ryvo-driver .sidebar-nav button {
+  min-height: 43px;
+  border-radius: 10px;
+  color: #c3c9c0;
+  font-size: 11px;
+}
+
+.ryvo-driver .sidebar-nav button:hover:not(.active) {
+  background: #ffffff10;
+  color: var(--ryvo-white);
+}
+
+.ryvo-driver .sidebar-nav button.active {
+  background: var(--ryvo-lime);
+  color: var(--ryvo-black);
+}
+
+.ryvo-driver .sidebar-nav .active .nav-icon {
+  color: var(--ryvo-black);
+}
+
+.ryvo-driver .nav-icon {
+  color: #b6beb3;
+}
+
+.ryvo-driver .nav-icon .ryvo-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.ryvo-driver .vehicle-icon .ryvo-icon {
+  width: 23px;
+  height: 23px;
+}
+
+.ryvo-driver .metric-icon .ryvo-icon,
+.ryvo-customer .passenger-stat-icon .ryvo-icon {
+  width: 17px;
+  height: 17px;
+}
+
+.ryvo-driver .nav-count {
+  background: var(--ryvo-lime);
+  color: var(--ryvo-black);
+}
+
+.ryvo-driver .driver-header {
+  min-height: 91px;
+  border-bottom-color: var(--ryvo-border);
+}
+
+.ryvo-driver .driver-header h1 {
+  color: var(--ryvo-ink);
+  font-size: 19px;
+}
+
+.ryvo-driver .availability-card {
+  border-radius: var(--ryvo-radius-card);
+  background: var(--ryvo-black);
+}
+
+.ryvo-driver .availability-card.online {
+  background: #20271d;
+}
+
+.ryvo-driver .availability-toggle {
+  border-radius: var(--ryvo-radius-control);
+}
+
+.ryvo-driver .metric-card,
+.ryvo-driver .ride-list,
+.ryvo-driver .account-section,
+.ryvo-driver .wallet-metrics article,
+.ryvo-driver .payout-form,
+.ryvo-driver .wallet-rows {
+  border-color: var(--ryvo-border);
+  border-radius: var(--ryvo-radius-card);
+  box-shadow: 0 5px 20px #11140f08;
+}
+
+.ryvo-driver .wallet-summary {
+  border-radius: var(--ryvo-radius-card);
+  background: var(--ryvo-black);
+}
+
+.ryvo-driver .wallet-summary .eyebrow {
+  color: var(--ryvo-lime);
+}
+
+.ryvo-driver .form-field input,
+.ryvo-driver .password-form input,
+.ryvo-driver .payout-form input,
+.ryvo-driver .auth-form input,
+.ryvo-driver .application-card,
+.ryvo-driver .status-card {
+  border-radius: var(--ryvo-radius-control);
+}
+
+.ryvo-driver .auth-form input:focus,
+.ryvo-driver .form-field input:focus,
+.ryvo-driver .password-form input:focus,
+.ryvo-driver .payout-form input:focus {
+  border-color: #9dc04c;
+  box-shadow: 0 0 0 3px #c9ef5e2c;
+}
+
+.ryvo-driver .vehicle-option {
+  border-radius: var(--ryvo-radius-control);
+}
+
+.ryvo-driver .vehicle-option.selected {
+  border-color: #9fbd5b;
+  background: #f7faef;
+}
+
+.ryvo-driver .step-item.active {
+  background: var(--ryvo-lime-soft);
+}
+
+.ryvo-driver .step-item.active .step-number,
+.ryvo-driver .progress-track span {
+  border-color: var(--ryvo-lime);
+  background: var(--ryvo-lime);
+  color: var(--ryvo-black);
+}
+
+.ryvo-driver .identity-choice label.chosen {
+  border-color: #a9c874;
+  background: #f6f9ee;
+}
+
+.ryvo-driver .identity-choice input,
+.ryvo-driver .remember-row input,
+.ryvo-driver .consent-check input {
+  accent-color: #718d34;
+}
+
+.ryvo-driver .status-icon {
+  background: var(--ryvo-lime-soft);
+  color: #526e2a;
+}
+
+.ryvo-driver .status-card .eyebrow {
+  color: #617d34;
+}
+
+.ryvo-driver .application-card,
+.ryvo-driver .status-card {
+  border-color: var(--ryvo-border);
+  border-radius: var(--ryvo-radius-card);
+}
+
+.ryvo-customer .ryvo-auth-card,
+.ryvo-driver .ryvo-auth-card {
+  width: min(100%, 460px);
+  max-width: 460px;
+  padding: 31px;
+  border: 1px solid var(--ryvo-border);
+  border-radius: var(--ryvo-radius-card);
+  background: var(--ryvo-white);
+  box-shadow: 0 18px 55px #1216100c;
+}
+
+.ryvo-customer .ryvo-auth-card .ryvo-brand,
+.ryvo-driver .ryvo-auth-card .ryvo-brand {
+  margin-bottom: 25px;
+}
+
+@media (max-width: 900px) {
+  .ryvo-auth-layout {
+    grid-template-columns: minmax(0, .9fr) minmax(380px, 1.1fr);
+  }
+
+  .ryvo-customer.passenger-dashboard {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+
+  .ryvo-customer .passenger-sidebar {
+    width: 220px !important;
+    min-width: 220px !important;
+  }
+
+  .ryvo-driver.driver-app {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+
+  .ryvo-driver .driver-sidebar {
+    width: 220px;
+  }
+
+  .ryvo-customer .passenger-main {
+    padding-right: 22px !important;
+    padding-left: 22px !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .ryvo-auth-layout {
+    display: block;
+  }
+
+  .ryvo-auth-story {
+    display: none;
+  }
+
+  .ryvo-auth-panel-wrap {
+    min-height: 100vh;
+    padding: 22px 16px;
+  }
+
+  .ryvo-customer.passenger-dashboard {
+    display: block !important;
+    padding-bottom: 70px;
+  }
+
+  .ryvo-customer .passenger-sidebar {
+    position: fixed !important;
+    top: auto !important;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 66px;
+    flex-direction: row !important;
+    align-items: center;
+    overflow: hidden;
+    padding: 4px 7px;
+    border-top: 1px solid #ffffff20;
+  }
+
+  .ryvo-customer .ryvo-sidebar-brand {
+    display: none;
+  }
+
+  .ryvo-customer .passenger-sidebar nav {
+    display: flex !important;
+    min-width: 0;
+    flex: 1;
+    flex-direction: row !important;
+    gap: 2px;
+    margin: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .ryvo-customer .passenger-sidebar nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .ryvo-customer .passenger-sidebar nav button {
+    display: grid !important;
+    flex: 0 0 38px;
+    min-height: 49px;
+    grid-template-rows: 20px auto;
+    justify-items: center;
+    gap: 1px;
+    padding: 4px 1px;
+    font-size: 6px;
+    line-height: 1.1;
+    text-align: center;
+  }
+
+  .ryvo-customer .passenger-sidebar nav button span {
+    width: auto;
+    min-width: 0;
+    font-size: 14px;
+  }
+
+  .ryvo-customer .passenger-sidebar > button {
+    flex: 0 0 38px;
+    width: 38px;
+    min-height: 43px;
+    margin: 0 0 0 3px;
+    padding: 0;
+    overflow: hidden;
+    font-size: 0;
+  }
+
+  .ryvo-customer .passenger-sidebar > button::before {
+    content: "↪";
+    font-size: 17px;
+  }
+
+  .ryvo-customer .passenger-main {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 14px 24px !important;
+  }
+
+  .ryvo-customer .passenger-dashboard-header {
+    min-height: 79px;
+    margin-bottom: 17px;
+  }
+
+  .ryvo-driver.driver-app {
+    display: block;
+    padding-bottom: 66px;
+  }
+
+  .ryvo-driver .driver-sidebar {
+    position: fixed;
+    z-index: 10;
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    height: 64px;
+    flex-direction: row;
+    align-items: center;
+    padding: 3px 8px;
+    border-top: 1px solid #ffffff20;
+  }
+
+  .ryvo-driver .sidebar-brand,
+  .ryvo-driver .sidebar-label {
+    display: none;
+  }
+
+  .ryvo-driver .sidebar-nav {
+    display: flex;
+    min-width: 0;
+    flex: 1;
+    justify-content: space-around;
+    gap: 3px;
+    overflow-x: auto;
+  }
+
+  .ryvo-driver .sidebar-nav button {
+    min-width: 54px;
+    min-height: 49px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    padding: 3px 5px;
+    font-size: 8px;
+  }
+
+  .ryvo-driver .nav-icon {
+    width: 18px;
+    height: 18px;
+    font-size: 15px;
+  }
+
+  .ryvo-driver .sidebar-bottom {
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .ryvo-driver .sidebar-support {
+    display: none;
+  }
+
+  .ryvo-driver .sidebar-logout {
+    display: grid;
+    width: 42px;
+    height: 45px;
+    place-items: center;
+    margin: 0;
+    padding: 0;
+    border-radius: 9px;
+    background: #ffffff10;
+    color: #fff;
+    font-size: 0;
+  }
+
+  .ryvo-driver .sidebar-logout span {
+    font-size: 0;
+  }
+
+  .ryvo-driver .sidebar-logout::before {
+    content: "↪";
+    font-size: 17px;
+  }
+
+  .ryvo-driver .driver-main {
+    width: 100%;
+    padding: 0 16px;
+  }
+
+  .ryvo-driver .driver-header {
+    min-height: 82px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ryvo-auth-panel-wrap {
+    padding: 14px;
+  }
+
+  .ryvo-customer .passenger-login-card,
+  .ryvo-customer .passenger-register-card,
+  .ryvo-customer .ryvo-auth-card,
+  .ryvo-driver .ryvo-auth-card {
+    padding: 23px 19px;
+  }
+
+  .ryvo-customer .passenger-dashboard-header h1,
+  .ryvo-driver .driver-header h1 {
+    font-size: 16px;
+  }
+}
+
+.ryvo-customer .passenger-main {
+  grid-column: 2;
+  max-width: 1360px;
+}
+
+.ryvo-customer .customer-home {
+  display: grid;
+  width: min(100%, 1120px);
+  gap: 25px;
+  margin: 0 auto;
+}
+
+.ryvo-customer .customer-hero {
+  position: relative;
+  display: flex;
+  min-height: 270px;
+  align-items: center;
+  overflow: hidden;
+  padding: clamp(26px, 4vw, 46px);
+  border: 1px solid #252a23;
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at 75% 48%, #c9ef5e18, transparent 34%),
+    linear-gradient(118deg, #10120f 0%, #171a14 100%);
+  color: var(--ryvo-white);
+}
+
+.ryvo-customer .customer-hero-copy {
+  position: relative;
+  z-index: 1;
+  width: min(58%, 520px);
+}
+
+.ryvo-customer .customer-eyebrow,
+.ryvo-customer .customer-section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #788273;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.ryvo-customer .customer-eyebrow {
+  color: var(--ryvo-lime);
+}
+
+.ryvo-customer .customer-eyebrow i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ryvo-lime);
+  box-shadow: 0 0 0 4px #c9ef5e20;
+}
+
+.ryvo-customer .customer-hero h2 {
+  margin: 15px 0 8px;
+  color: var(--ryvo-white);
+  font: 800 clamp(42px, 5.2vw, 66px)/1 var(--ryvo-font-display);
+  letter-spacing: -3px;
+}
+
+.ryvo-customer .customer-hero h2 em {
+  color: var(--ryvo-lime);
+  font-style: normal;
+}
+
+.ryvo-customer .customer-hero-copy > p {
+  margin: 0 0 23px;
+  color: #bec4b9;
+  font-size: 13px;
+}
+
+.ryvo-customer .customer-hero-button {
+  min-width: 164px;
+  min-height: 50px;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.ryvo-customer .customer-hero-button span {
+  font-size: 18px;
+}
+
+.ryvo-customer .customer-hero-art {
+  position: absolute;
+  top: 50%;
+  right: 7%;
+  display: grid;
+  width: min(36vw, 350px);
+  aspect-ratio: 1;
+  place-items: center;
+  transform: translateY(-50%);
+}
+
+.ryvo-customer .customer-art-ring,
+.ryvo-customer .customer-art-road,
+.ryvo-customer .customer-art-car {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.ryvo-customer .customer-art-ring {
+  border: 1px solid #c9ef5e1c;
+}
+
+.ryvo-customer .customer-art-ring--one {
+  inset: 9%;
+}
+
+.ryvo-customer .customer-art-ring--two {
+  inset: 25%;
+  border-color: #c9ef5e32;
+}
+
+.ryvo-customer .customer-art-road {
+  width: 78%;
+  height: 28%;
+  border: 1px dashed #c9ef5e70;
+  border-right-color: transparent;
+  border-radius: 50%;
+  transform: rotate(-23deg);
+}
+
+.ryvo-customer .customer-art-car {
+  width: 72px;
+  height: 72px;
+  background: var(--ryvo-lime);
+  color: var(--ryvo-black);
+  box-shadow: 0 0 45px #c9ef5e50;
+  transform: rotate(-23deg);
+}
+
+.ryvo-customer .customer-art-car .ryvo-icon {
+  width: 34px;
+  height: 34px;
+}
+
+.ryvo-customer .customer-destination-button {
+  display: flex;
+  width: 100%;
+  min-height: 82px;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px;
+  border: 1px solid var(--ryvo-border);
+  border-radius: 16px;
+  background: var(--ryvo-white);
+  color: var(--ryvo-ink);
+  text-align: left;
+  box-shadow: 0 8px 26px #11140f08;
+  cursor: pointer;
+  transition: border-color .16s ease, transform .16s ease;
+}
+
+.ryvo-customer .customer-destination-button:hover {
+  transform: translateY(-1px);
+  border-color: #b7d76b;
+}
+
+.ryvo-customer .customer-destination-icon {
+  display: grid;
+  flex: 0 0 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 13px;
+  background: var(--ryvo-lime-soft);
+  color: #405723;
+}
+
+.ryvo-customer .customer-destination-copy {
+  display: grid;
+  flex: 1;
+  gap: 5px;
+}
+
+.ryvo-customer .customer-destination-copy small {
+  color: #838b80;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.ryvo-customer .customer-destination-copy b {
+  color: var(--ryvo-ink);
+  font: 700 15px var(--ryvo-font-display);
+}
+
+.ryvo-customer .customer-destination-arrow,
+.ryvo-customer .customer-vehicle-arrow {
+  color: #556d30;
+  font-size: 20px;
+}
+
+.ryvo-customer .customer-section-title {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 13px;
+}
+
+.ryvo-customer .customer-section-title h2 {
+  margin: 5px 0 0;
+  color: var(--ryvo-ink);
+  font: 800 18px var(--ryvo-font-display);
+  letter-spacing: -.4px;
+}
+
+.ryvo-customer .customer-text-action {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  gap: 6px;
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  color: #4f682a;
+  font: 700 11px var(--ryvo-font-body);
+  cursor: pointer;
+}
+
+.ryvo-customer .customer-text-action:hover {
+  color: #293b12;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ryvo-customer .customer-vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ryvo-customer .customer-vehicle-card {
+  display: grid;
+  min-width: 0;
+  min-height: 122px;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto 1fr;
+  align-items: center;
+  gap: 11px;
+  padding: 16px;
+  border: 1px solid var(--ryvo-border);
+  border-radius: 15px;
+  background: var(--ryvo-white);
+  color: var(--ryvo-ink);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease;
+}
+
+.ryvo-customer .customer-vehicle-card:hover,
+.ryvo-customer .customer-vehicle-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: #b2d261;
+  box-shadow: 0 9px 24px #15190e10;
+}
+
+.ryvo-customer .customer-vehicle-icon {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  grid-row: 1;
+  place-items: center;
+  border-radius: 13px;
+  background: var(--ryvo-lime-soft);
+  color: #405723;
+}
+
+.ryvo-customer .customer-vehicle-icon .ryvo-icon {
+  width: 23px;
+  height: 23px;
+}
+
+.ryvo-customer .customer-vehicle-arrow {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.ryvo-customer .customer-vehicle-copy {
+  display: grid;
+  grid-column: 1 / -1;
+  gap: 4px;
+}
+
+.ryvo-customer .customer-vehicle-copy b {
+  color: var(--ryvo-ink);
+  font: 800 13px var(--ryvo-font-display);
+}
+
+.ryvo-customer .customer-vehicle-copy small {
+  color: #7d867b;
+  font-size: 10px;
+}
+
+.ryvo-customer .customer-stats-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+}
+
+.ryvo-customer .customer-stats-grid .passenger-stat-card {
+  min-width: 0;
+  min-height: 84px;
+  gap: 12px;
+  padding: 15px;
+  box-shadow: none;
+}
+
+.ryvo-customer .customer-stats-grid .passenger-stat-card h2 {
+  margin: 0 0 3px;
+  font-size: 20px;
+}
+
+.ryvo-customer .customer-stats-grid .passenger-stat-card p {
+  margin: 0;
+  color: #778073;
+  font-size: 9px;
+}
+
+.ryvo-customer .customer-stats-grid .passenger-stat-icon {
+  flex: 0 0 37px;
+  width: 37px;
+  height: 37px;
+  border-radius: 11px;
+}
+
+.ryvo-customer .customer-recent-card {
+  margin: 0;
+  padding: 21px;
+}
+
+.ryvo-customer .customer-recent-card .customer-section-title {
+  margin-bottom: 14px;
+}
+
+.ryvo-customer .customer-booking-list {
+  display: grid;
+}
+
+.ryvo-customer .customer-booking-row {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: 38px minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 0;
+  border-top: 1px solid #edf0e9;
+}
+
+.ryvo-customer .customer-booking-icon {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--ryvo-lime-soft);
+  color: #455d27;
+}
+
+.ryvo-customer .customer-booking-route {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+}
+
+.ryvo-customer .customer-booking-route b {
+  overflow: hidden;
+  color: #272d25;
+  font: 700 11px var(--ryvo-font-body);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ryvo-customer .customer-booking-route b span {
+  padding: 0 4px;
+  color: #718e3e;
+}
+
+.ryvo-customer .customer-booking-route small {
+  overflow: hidden;
+  color: #818a7e;
+  font-size: 9px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ryvo-customer .customer-booking-row .passenger-status-badge {
+  padding: 6px 9px;
+  border-radius: 99px;
+  background: var(--ryvo-lime-soft);
+  color: #475f28;
+  font-size: 8px;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.ryvo-customer .customer-booking-fare {
+  color: #242a21;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.ryvo-customer .customer-empty-rides {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 13px;
+  border-top: 1px solid #edf0e9;
+}
+
+.ryvo-customer .customer-empty-icon {
+  display: grid;
+  flex: 0 0 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--ryvo-lime-soft);
+  color: #455d27;
+}
+
+.ryvo-customer .customer-empty-rides > div {
+  flex: 1;
+}
+
+.ryvo-customer .customer-empty-rides > div b {
+  color: var(--ryvo-ink);
+  font: 700 11px var(--ryvo-font-display);
+}
+
+.ryvo-customer .customer-empty-rides p {
+  margin: 4px 0 0;
+  color: #7d867b;
+  font-size: 9px;
+}
+
+.ryvo-customer .customer-empty-rides .ryvo-button {
+  min-height: 40px;
+  font-size: 10px;
+}
+
+.ryvo-customer .customer-booking-card {
+  margin: 0 auto;
+  padding: 23px;
+}
+
+.ryvo-customer .customer-booking-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(250px, .75fr);
+  align-items: start;
+  gap: 22px;
+}
+
+.ryvo-customer .customer-booking-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 14px;
+  max-width: none;
+}
+
+.ryvo-customer .customer-booking-form .passenger-form-group:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+.ryvo-customer .customer-booking-form .passenger-form-group {
+  min-width: 0;
+  margin-bottom: 15px;
+}
+
+.ryvo-customer .customer-booking-form .passenger-form-group label {
+  color: #3d4739;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.ryvo-customer .customer-booking-form input {
+  min-width: 0;
+  min-height: 47px;
+  padding: 0 12px;
+  background: #fcfdfb;
+  font-size: 11px;
+}
+
+.ryvo-customer .customer-vehicle-picker {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ryvo-customer .customer-vehicle-choice {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  min-height: 74px;
+  justify-items: center;
+  align-content: center;
+  gap: 7px;
+  padding: 8px 4px;
+  border: 1px solid var(--ryvo-border);
+  border-radius: 11px;
+  background: var(--ryvo-white);
+  color: #46513e;
+  font-size: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ryvo-customer .customer-vehicle-choice .ryvo-icon {
+  width: 21px;
+  height: 21px;
+}
+
+.ryvo-customer .customer-vehicle-choice.selected {
+  border-color: #8fab49;
+  background: #f2f7e7;
+  color: #33461b;
+  box-shadow: 0 0 0 2px #c9ef5e30;
+}
+
+.ryvo-customer .customer-vehicle-choice i {
+  position: absolute;
+  top: 5px;
+  right: 6px;
+  display: grid;
+  width: 15px;
+  height: 15px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--ryvo-lime);
+  color: var(--ryvo-black);
+  font-size: 9px;
+  font-style: normal;
+}
+
+.ryvo-customer .customer-submit-btn {
+  width: 100%;
+  min-height: 52px;
+  grid-column: 1 / -1;
+  justify-content: space-between;
+  margin-top: 2px;
+  padding: 0 18px;
+  font-size: 12px;
+}
+
+.ryvo-customer .customer-trip-preview {
+  overflow: hidden;
+  border: 1px solid var(--ryvo-border);
+  border-radius: 15px;
+  background: #fff;
+}
+
+.ryvo-customer .customer-map-preview {
+  position: relative;
+  min-height: 190px;
+  overflow: hidden;
+  background-color: #eef2ea;
+  background-image:
+    linear-gradient(32deg, transparent 45%, #dce5d5 46%, #dce5d5 48%, transparent 49%),
+    linear-gradient(145deg, transparent 38%, #dce5d5 39%, #dce5d5 41%, transparent 42%),
+    linear-gradient(90deg, #e1e9dc 1px, transparent 1px),
+    linear-gradient(#e1e9dc 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 34px 34px, 34px 34px;
+}
+
+.ryvo-customer .customer-map-road {
+  position: absolute;
+  display: block;
+  height: 9px;
+  border: 2px solid #fff;
+  border-right: 0;
+  border-left: 0;
+  border-radius: 50%;
+  opacity: .9;
+}
+
+.ryvo-customer .customer-map-road--one {
+  top: 28%;
+  left: -7%;
+  width: 112%;
+  transform: rotate(-18deg);
+}
+
+.ryvo-customer .customer-map-road--two {
+  top: 58%;
+  left: 3%;
+  width: 110%;
+  transform: rotate(17deg);
+}
+
+.ryvo-customer .customer-map-road--three {
+  top: 42%;
+  left: 24%;
+  width: 95%;
+  transform: rotate(67deg);
+}
+
+.ryvo-customer .customer-map-pin {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 5px solid #ffffffa8;
+  border-radius: 50%;
+  background: var(--ryvo-lime);
+  color: #3e5523;
+  box-shadow: 0 4px 12px #1c25172b;
+  transform: translate(-50%, -50%);
+}
+
+.ryvo-customer .customer-map-note {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 6px 9px;
+  border: 1px solid #ffffff9e;
+  border-radius: 8px;
+  background: #ffffffd9;
+  color: #55604e;
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.ryvo-customer .customer-route-summary {
+  position: relative;
+  display: grid;
+  grid-template-columns: 12px minmax(0, 1fr);
+  gap: 0 10px;
+  padding: 16px;
+}
+
+.ryvo-customer .customer-route-point {
+  z-index: 1;
+  width: 9px;
+  height: 9px;
+  margin: 4px 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #89a949;
+  box-shadow: 0 0 0 1px #89a949;
+}
+
+.ryvo-customer .customer-route-point--drop {
+  background: #252b22;
+  box-shadow: 0 0 0 1px #252b22;
+}
+
+.ryvo-customer .customer-route-connector {
+  position: absolute;
+  top: 28px;
+  bottom: 27px;
+  left: 21px;
+  border-left: 1px dashed #b5c29e;
+}
+
+.ryvo-customer .customer-route-summary > div {
+  display: grid;
+  gap: 4px;
+  padding-bottom: 12px;
+}
+
+.ryvo-customer .customer-route-summary > div:last-child {
+  padding: 0;
+}
+
+.ryvo-customer .customer-route-summary small {
+  color: #899184;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: .8px;
+}
+
+.ryvo-customer .customer-route-summary b {
+  overflow: hidden;
+  color: #333c2f;
+  font-size: 9px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ryvo-customer .customer-map-disclaimer {
+  margin: 0;
+  padding: 0 16px 15px;
+  color: #778173;
+  font-size: 8px;
+  line-height: 1.6;
+}
+
+.ryvo-customer .customer-more-menu {
+  display: none;
+}
+
+.ryvo-customer .passenger-sidebar nav button.customer-more-button {
+  display: none !important;
+}
+
+@media (max-width: 900px) {
+  .ryvo-customer .customer-vehicle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ryvo-customer .customer-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .ryvo-customer .passenger-sidebar nav {
+    gap: 3px;
+  }
+
+  .ryvo-customer .passenger-sidebar nav button[data-mobile-hidden="true"],
+  .ryvo-customer .passenger-sidebar > .customer-sidebar-logout {
+    display: none !important;
+  }
+
+  .ryvo-customer .passenger-sidebar nav button:not([data-mobile-hidden="true"]) {
+    display: grid !important;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 54px;
+    grid-template-rows: 22px auto;
+    justify-items: center;
+    gap: 2px;
+    padding: 4px 2px;
+    font-size: 9px;
+    line-height: 1.1;
+    text-align: center;
+  }
+
+  .ryvo-customer .passenger-sidebar nav button:not([data-mobile-hidden="true"]) > span {
+    display: grid;
+    width: auto;
+    min-width: 0;
+    height: 20px;
+    place-items: center;
+    font-size: 16px;
+  }
+
+  .ryvo-customer .passenger-sidebar nav button.customer-more-button {
+    display: grid !important;
+  }
+
+  .ryvo-customer .customer-more-button small {
+    color: inherit;
+    font: inherit;
+  }
+
+  .ryvo-customer .customer-more-menu {
+    position: fixed;
+    z-index: 30;
+    right: 10px;
+    bottom: 76px;
+    display: grid;
+    width: min(280px, calc(100vw - 20px));
+    gap: 3px;
+    padding: 10px;
+    border: 1px solid #e5e9e2;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 16px 42px #11140f24;
+  }
+
+  .ryvo-customer .customer-more-menu-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3px 4px 7px 10px;
+    color: #788173;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .ryvo-customer .customer-more-menu-heading button {
+    display: grid;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    border: 0;
+    border-radius: 8px;
+    background: #f3f5f0;
+    color: #434b3e;
+    font-size: 19px;
+  }
+
+  .ryvo-customer .customer-more-menu > button:not(.customer-more-signout) {
+    display: flex;
+    min-height: 43px;
+    align-items: center;
+    gap: 11px;
+    padding: 0 10px;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    color: #414a3b;
+    font: 600 11px var(--ryvo-font-body);
+    text-align: left;
+  }
+
+  .ryvo-customer .customer-more-menu > button.active,
+  .ryvo-customer .customer-more-menu > button:not(.customer-more-signout):hover {
+    background: var(--ryvo-lime-soft);
+    color: #33461b;
+  }
+
+  .ryvo-customer .customer-more-menu > button .ryvo-icon {
+    width: 17px;
+    height: 17px;
+  }
+
+  .ryvo-customer .customer-more-menu > .customer-more-signout {
+    min-height: 42px;
+    margin-top: 5px;
+    padding: 0 10px;
+    border: 1px solid #e5e9e2;
+    border-radius: 9px;
+    background: #f8f9f6;
+    color: #414a3b;
+    font: 700 10px var(--ryvo-font-body);
+    text-align: left;
+  }
+
+  .ryvo-customer .customer-home {
+    gap: 20px;
+  }
+
+  .ryvo-customer .customer-hero {
+    min-height: 245px;
+    padding: 25px;
+  }
+
+  .ryvo-customer .customer-hero-copy {
+    width: 65%;
+  }
+
+  .ryvo-customer .customer-hero-art {
+    right: -9%;
+    width: 47vw;
+  }
+
+  .ryvo-customer .customer-art-car {
+    width: 56px;
+    height: 56px;
+  }
+
+  .ryvo-customer .customer-destination-button {
+    min-height: 74px;
+    padding: 12px;
+  }
+
+  .ryvo-customer .customer-section-title h2 {
+    font-size: 16px;
+  }
+
+  .ryvo-customer .customer-booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .ryvo-customer .customer-trip-preview {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1fr);
+  }
+
+  .ryvo-customer .customer-map-preview {
+    min-height: 170px;
+  }
+
+  .ryvo-customer .customer-map-disclaimer {
+    grid-column: 1 / -1;
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .ryvo-customer .customer-hero {
+    min-height: 218px;
+    padding: 22px 19px;
+    border-radius: 17px;
+  }
+
+  .ryvo-customer .customer-hero-copy {
+    width: 72%;
+  }
+
+  .ryvo-customer .customer-hero h2 {
+    font-size: 44px;
+    letter-spacing: -2px;
+  }
+
+  .ryvo-customer .customer-hero-copy > p {
+    max-width: 170px;
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .ryvo-customer .customer-hero-button {
+    min-width: 142px;
+    min-height: 45px;
+    font-size: 10px;
+  }
+
+  .ryvo-customer .customer-hero-art {
+    right: -21%;
+    width: 54vw;
+  }
+
+  .ryvo-customer .customer-art-car {
+    width: 44px;
+    height: 44px;
+  }
+
+  .ryvo-customer .customer-art-car .ryvo-icon {
+    width: 25px;
+    height: 25px;
+  }
+
+  .ryvo-customer .customer-destination-copy b {
+    font-size: 12px;
+  }
+
+  .ryvo-customer .customer-section-title {
+    align-items: flex-start;
+  }
+
+  .ryvo-customer .customer-section-title h2 {
+    font-size: 15px;
+  }
+
+  .ryvo-customer .customer-text-action {
+    min-height: 30px;
+    font-size: 9px;
+    white-space: nowrap;
+  }
+
+  .ryvo-customer .customer-vehicle-grid {
+    gap: 8px;
+  }
+
+  .ryvo-customer .customer-vehicle-card {
+    min-height: 106px;
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .ryvo-customer .customer-vehicle-copy b {
+    font-size: 11px;
+  }
+
+  .ryvo-customer .customer-vehicle-copy small {
+    font-size: 8px;
+  }
+
+  .ryvo-customer .customer-stats-grid {
+    gap: 8px;
+  }
+
+  .ryvo-customer .customer-stats-grid .passenger-stat-card {
+    min-height: 72px;
+    gap: 9px;
+    padding: 11px;
+  }
+
+  .ryvo-customer .customer-stats-grid .passenger-stat-card h2 {
+    font-size: 17px;
+  }
+
+  .ryvo-customer .customer-stats-grid .passenger-stat-card p {
+    font-size: 8px;
+  }
+
+  .ryvo-customer .customer-empty-rides {
+    flex-wrap: wrap;
+  }
+
+  .ryvo-customer .customer-empty-rides > div {
+    min-width: calc(100% - 55px);
+  }
+
+  .ryvo-customer .customer-empty-rides .ryvo-button {
+    width: 100%;
+  }
+
+  .ryvo-customer .customer-booking-card {
+    padding: 16px;
+  }
+
+  .ryvo-customer .customer-booking-form {
+    grid-template-columns: 1fr;
+  }
+
+  .ryvo-customer .customer-booking-form .passenger-form-group:nth-child(3) {
+    grid-column: auto;
+  }
+
+  .ryvo-customer .customer-trip-preview {
+    grid-template-columns: 1fr;
+  }
+
+  .ryvo-customer .customer-map-preview {
+    min-height: 140px;
+  }
+}

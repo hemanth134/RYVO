@@ -1,0 +1,14 @@
+{
+  "appId": "com.ryvo.customer",
+  "appName": "RYVO",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "StatusBar": {
+      "backgroundColor": "#10120f",
+      "style": "LIGHT"
+    }
+  }
+}
